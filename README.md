@@ -1,5 +1,11 @@
 # form-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="form-kit — 24 form controls for offline apps — inputs, OTP, select, autocomplete, calendar, upload, checkbox, switch, slider, rate, toggles, colour — with one API and one validation pass." width="100%">
+</p>
+<!-- visual:end -->
+
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/form-kit/)
 [![test](https://github.com/drsamonline/form-kit/actions/workflows/test.yml/badge.svg)](https://github.com/drsamonline/form-kit/actions/workflows/test.yml)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
